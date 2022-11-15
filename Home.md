@@ -16,6 +16,11 @@ https://thonny.org/
 
 Open and run thing-test-hello.py in Thonny
 
+## Build
+
+* Wire up button and run thing-test-button.py
+* Wire up photoresitor and run thing-test-photoresitor.py
+
 
 
 
