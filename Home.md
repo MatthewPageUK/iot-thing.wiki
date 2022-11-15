@@ -14,4 +14,8 @@ https://thonny.org/
 
 ## Connect to the Pico
 
-Open and run thing-test-hello.py
+Open and run thing-test-hello.py in Thonny
+
+
+
+
