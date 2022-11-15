@@ -4,9 +4,9 @@
 
 https://micropython.org/download/rp2-pico-w/
 
-Download uf2 file
-Plugin Pico while holding down boot select
-Copy uf2 file to the Pico
+* Download uf2 file
+* Plugin Pico while holding down boot select
+* Copy uf2 file to the Pico
 
 ## Install Thonny
 
