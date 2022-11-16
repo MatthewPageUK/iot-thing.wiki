@@ -35,6 +35,6 @@ Open and run thing-test-hello.py in Thonny
 
 ## More...
 
+![Box 1 v29](https://user-images.githubusercontent.com/46349796/202060634-216bedaa-5bcc-4341-af41-8f6dfe02c5ed.jpg)
 
-
-
+## ...
