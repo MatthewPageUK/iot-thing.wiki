@@ -27,3 +27,9 @@ Open and run thing-test-hello.py in Thonny
 ![MattThing_bb](https://user-images.githubusercontent.com/46349796/202055932-fd4460dc-ee3f-4862-a429-dc89cc754b2a.jpg)
 
 ## The Schematic...
+
+![MattThing_schem](https://user-images.githubusercontent.com/46349796/202056199-7fb9c07e-88c8-4fb6-8df7-0b224aee8a65.jpg)
+
+
+
+
