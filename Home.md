@@ -22,5 +22,8 @@ Open and run thing-test-hello.py in Thonny
 * Wire up photoresitor and run thing-test-photoresitor.py
 
 
+## Make your breadboard
 
+![MattThing_bb](https://user-images.githubusercontent.com/46349796/202055932-fd4460dc-ee3f-4862-a429-dc89cc754b2a.jpg)
 
+## The Schematic...
