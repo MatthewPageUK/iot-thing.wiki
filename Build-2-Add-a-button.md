@@ -28,6 +28,9 @@ Note the wiring on the button, the connection crosses over the pins when the but
 
 ## Run the button test
 
+
+![image](https://user-images.githubusercontent.com/46349796/202829510-3c1a0d14-fa7b-4160-8d56-82a4e7848312.png)
+
 ....
 
 
