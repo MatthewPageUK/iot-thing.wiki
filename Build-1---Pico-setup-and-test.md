@@ -8,11 +8,15 @@ Aim : To connect the Pico to your computer and run a simple test program
 
 ## 1. Install Thonny
 
-from?
+Thonny is a Python IDE for Beginners. It helps you write code and run it on your Pico. Download for free from https://thonny.org/.
 
-## 2. Download Mircropython
+![image](https://user-images.githubusercontent.com/46349796/202829160-04e9e2ec-11a7-409b-82e8-fd316f2f7d13.png)
 
-kkkk
+## 2. Download MircroPython
+
+MicroPython is a cut-down version of the Python programming language. To use it on your Pico you will need to download a UF2 from here 
+
+https://micropython.org/download/rp2-pico-w/rp2-pico-w-latest.uf2
 
 ## 3. Install Micropython
 
